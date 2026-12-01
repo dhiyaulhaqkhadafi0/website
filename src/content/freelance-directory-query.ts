@@ -8,7 +8,7 @@ export const DIRECTORY_FIELDS = [
   { key: "type", label: "Jenis platform", short: "Semua jenis", values: (p: FreelancePlatform) => [p.type] },
   { key: "opportunity", label: "Tipe peluang", short: "Semua peluang", values: (p: FreelancePlatform) => p.opportunityTypes },
 ];
-const aliases: Record<string, string> = { menulis: "writing", writer: "writing", penulis: "writing", desain: "design", developer: "development", coding: "development", worldwide: "internasional", global: "internasional", jobs: "job", lowongan: "job" };
+const aliases: Record<string, string> = { menulis: "writing", writer: "writing", penulis: "writing", desain: "design", developer: "development", coding: "development", worldwide: "internasional", global: "internasional", jobs: "job", lowongan: "job", penerjemah: "translation", penerjemahan: "translation", tutor: "teaching", mengajar: "teaching", transkripsi: "transcription", pengujian: "testing", keuangan: "finance", hukum: "legal", kesehatan: "healthcare" };
 const normalize = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 export function directoryResults(platforms: FreelancePlatform[], params: URLSearchParams) {
   const tokens = normalize(params.get("q") ?? "").trim().split(/\s+/).filter(Boolean);

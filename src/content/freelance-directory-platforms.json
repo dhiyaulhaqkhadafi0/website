@@ -1,0 +1,1311 @@
+[
+  {
+    "slug": "projects-co-id",
+    "name": "Projects.co.id",
+    "kind": "marketplace",
+    "regions": [
+      "Indonesia"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Development",
+      "Design",
+      "Writing",
+      "Data",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://projects.co.id/public/browse_projects/listing",
+    "description": "Proyek lokal untuk website, desain, penerjemahan, dan pengolahan data.",
+    "caution": "Utamakan proyek dengan dana dan milestone yang jelas. Lihat fee serta aturan penarikan sebelum memasukkan bid.",
+    "source": "https://projects.co.id/public/pages/faq_worker"
+  },
+  {
+    "slug": "fastwork-id",
+    "name": "Fastwork Indonesia",
+    "kind": "marketplace",
+    "regions": [
+      "Indonesia"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Design",
+      "Development",
+      "Writing",
+      "Marketing",
+      "Audio & Video"
+    ],
+    "website": "https://jobboard.fastwork.id/jobs",
+    "description": "Marketplace jasa Indonesia dengan paket desain, konten, programming, dan pemasaran.",
+    "caution": "Buat paket dalam rupiah dengan deliverable yang bisa diperiksa. Patuhi alur pembayaran pesanan di platform.",
+    "source": "https://fastwork.id/"
+  },
+  {
+    "slug": "sribu",
+    "name": "Sribu",
+    "kind": "marketplace",
+    "regions": [
+      "Indonesia"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Design",
+      "Writing",
+      "Development",
+      "Marketing",
+      "Audio & Video"
+    ],
+    "website": "https://go.sribu.com/id/how-it-works-freelancer/",
+    "description": "Klien Indonesia mencari jasa kreatif, pemasaran, dan pengembangan digital.",
+    "caution": "Cek persyaratan verifikasi freelancer serta potongan dan jadwal pencairan yang berlaku di akun.",
+    "source": "https://academy.sribu.com/community-faq/cara-daftar-freelancer"
+  },
+  {
+    "slug": "glints",
+    "name": "Glints",
+    "kind": "board",
+    "regions": [
+      "Asia Pasifik"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Marketing",
+      "Customer Support",
+      "Finance",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://glints.com/id/opportunities/jobs/explore?keyword=remote",
+    "description": "Listing Indonesia dan Asia Tenggara, termasuk penjualan, operasi, dan teknologi.",
+    "caution": "Baca ulang pengaturan lokasi. Label remote pada pencarian dapat muncul bersama posisi hybrid."
+  },
+  {
+    "slug": "jobstreet",
+    "name": "Jobstreet by SEEK",
+    "kind": "board",
+    "regions": [
+      "Asia Pasifik"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Customer Support",
+      "Finance",
+      "Marketing",
+      "Healthcare",
+      "Development",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://id.jobstreet.com/Remote-jobs",
+    "description": "Pencarian pekerjaan remote di Indonesia dari layanan Jobstreet by SEEK.",
+    "caution": "Saring oleh jenis kerja dan lokasi. Pastikan posisi work from home benar-benar menerima domisilimu."
+  },
+  {
+    "slug": "dealls",
+    "name": "Dealls",
+    "kind": "board",
+    "regions": [
+      "Indonesia"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Marketing",
+      "Development",
+      "Product",
+      "Finance",
+      "Sales"
+    ],
+    "website": "https://dealls.com/?location=remote",
+    "description": "Peluang remote dari perusahaan Indonesia, termasuk startup dan organisasi yang sedang bertumbuh.",
+    "caution": "Cek jenis kontrak dan apakah posisi remote tetap mensyaratkan kunjungan kantor."
+  },
+  {
+    "slug": "dynamite-jobs",
+    "name": "Dynamite Jobs",
+    "kind": "remote",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Customer Support",
+      "Marketing",
+      "Design",
+      "Sales",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://dynamitejobs.com/remote-jobs",
+    "description": "Lowongan remote lintas fungsi dengan keterangan wilayah dan zona waktu.",
+    "caution": "Fokus pada lowongan global atau cakupan wilayah yang mencantumkan Asia secara eksplisit."
+  },
+  {
+    "slug": "remote-co",
+    "name": "Remote.co",
+    "kind": "remote",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Customer Support",
+      "Development",
+      "Writing",
+      "Healthcare",
+      "Finance"
+    ],
+    "website": "https://remote.co/remote-jobs",
+    "description": "Direktori dengan kategori remote untuk support, healthcare, akuntansi, dan teknologi.",
+    "caution": "Periksa versi listing yang bisa dilihat publik serta nilai akses berbayar. Banyak peran punya batas negara."
+  },
+  {
+    "slug": "remote-rocketship",
+    "name": "Remote Rocketship",
+    "kind": "remote",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Development",
+      "Data",
+      "Product",
+      "Design",
+      "Finance"
+    ],
+    "website": "https://www.remoterocketship.com/",
+    "description": "Mesin pencarian remote dengan filter jabatan, teknologi, dan lokasi.",
+    "caution": "Bandingkan hasil yang dapat dilihat publik sebelum mengambil langganan. Konfirmasi status lowongan di situs perusahaan."
+  },
+  {
+    "slug": "jobgether",
+    "name": "Jobgether",
+    "kind": "remote",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Development",
+      "Data",
+      "Sales",
+      "Marketing",
+      "Customer Support"
+    ],
+    "website": "https://jobgether.com/remote-jobs",
+    "description": "Pencarian kerja remote dengan cakupan negara dan rekomendasi berdasarkan profil.",
+    "caution": "Cek tujuan aplikasi dan status peran pada karier employer. Ringkasan listing bisa berubah setelah iklan diperbarui."
+  },
+  {
+    "slug": "remote-com-jobs",
+    "name": "Remote Jobs by Remote",
+    "kind": "remote",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Customer Support",
+      "Marketing",
+      "Finance",
+      "Sales"
+    ],
+    "website": "https://remote.com/jobs",
+    "description": "Papan lowongan remote dari Remote dengan filter peran dan wilayah kerja.",
+    "caution": "Periksa kemampuan employer mempekerjakan orang di Indonesia. Layanan payroll Remote bersifat terpisah dari listing."
+  },
+  {
+    "slug": "indeed-indonesia",
+    "name": "Indeed Indonesia",
+    "kind": "board",
+    "regions": [
+      "Indonesia"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Writing",
+      "Customer Support",
+      "Finance",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://id.indeed.com/jobs?q=remote",
+    "description": "Pencarian lowongan remote dan WFH dalam versi Indonesia dari Indeed.",
+    "caution": "Cari juga kata kerja dari rumah dan periksa lowongan duplikat pada situs perusahaan."
+  },
+  {
+    "slug": "hubstaff-talent",
+    "name": "Hubstaff Talent",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Design",
+      "Admin & Virtual Assistance",
+      "Marketing",
+      "Customer Support"
+    ],
+    "website": "https://hubstafftalent.net/",
+    "description": "Direktori profil freelancer dan lowongan remote dari Hubstaff.",
+    "caution": "Sepakati invoice, mata uang, dan jadwal pembayaran langsung dengan klien. Direktori profil ini tidak menahan dana proyek."
+  },
+  {
+    "slug": "guru",
+    "name": "Guru",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Development",
+      "Writing",
+      "Design",
+      "Finance",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://www.guru.com/d/jobs/",
+    "description": "Bid proyek untuk programming, administrasi, desain, dan penulisan dengan opsi SafePay.",
+    "caution": "Minta SafePay didanai sebelum mulai. Periksa bid dan fee paket agar harga bersih masuk akal."
+  },
+  {
+    "slug": "workana",
+    "name": "Workana",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Development",
+      "Writing",
+      "Design",
+      "Marketing",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://www.workana.com/jobs",
+    "description": "Marketplace kontrak keterampilan digital dengan basis klien kuat di Amerika Latin.",
+    "caution": "Kemampuan bahasa Spanyol atau Portugis dapat membantu. Cek permintaan bahasa dan biaya proyek."
+  },
+  {
+    "slug": "truelancer",
+    "name": "Truelancer",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Development",
+      "Writing",
+      "Design",
+      "Data",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://www.truelancer.com/freelance-jobs",
+    "description": "Marketplace proyek dengan proposal, termasuk data entry dan website.",
+    "caution": "Pilih klien yang memiliki detail pekerjaan dan alur Safe Deposit yang jelas. Hitung batas proposal dan biaya penarikan dana."
+  },
+  {
+    "slug": "yunojuno",
+    "name": "YunoJuno",
+    "kind": "network",
+    "regions": [
+      "Inggris"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Design",
+      "Marketing",
+      "Development",
+      "Product",
+      "Management"
+    ],
+    "website": "https://www.yunojuno.com/freelancers",
+    "description": "Jaringan kontraktor kreatif, teknologi, dan marketing dengan pasar utama Inggris.",
+    "caution": "Pastikan persyaratan lokasi, hak kerja, atau struktur badan usaha sebelum mengikuti proses kontrak."
+  },
+  {
+    "slug": "designcrowd",
+    "name": "DesignCrowd",
+    "kind": "contest",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Design"
+    ],
+    "website": "https://www.designcrowd.com/jobs/home",
+    "description": "Brief logo, grafis, dan desain visual melalui kompetisi atau pekerjaan desain.",
+    "caution": "Cek fee dan pencairan. Pada kontes, hanya desain yang memenuhi ketentuan hadiah yang dibayar."
+  },
+  {
+    "slug": "designhill",
+    "name": "Designhill",
+    "kind": "contest",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Design"
+    ],
+    "website": "https://www.designhill.com/designers",
+    "description": "Marketplace desain untuk kontes dan jasa kreatif yang ditawarkan dari profil.",
+    "caution": "Baca kriteria hadiah, batas revisi, dan pengalihan hak karya sebelum mengirim desain."
+  },
+  {
+    "slug": "creativepool",
+    "name": "Creativepool",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Design",
+      "Audio & Video",
+      "Marketing",
+      "Writing"
+    ],
+    "website": "https://jobs.creativepool.com/jobs/",
+    "description": "Lowongan industri kreatif, agensi, konten, dan produksi dalam satu direktori.",
+    "caution": "Saring posisi freelance dan remote. Sebagian besar listing bisa meminta kehadiran di lokasi tertentu."
+  },
+  {
+    "slug": "the-dots",
+    "name": "The Dots",
+    "kind": "board",
+    "regions": [
+      "Inggris"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Design",
+      "Marketing",
+      "Writing",
+      "Audio & Video",
+      "Product"
+    ],
+    "website": "https://the-dots.com/jobs",
+    "description": "Papan kerja kreatif dengan profil proyek dan jaringan profesional di Inggris.",
+    "caution": "Periksa kebutuhan domisili atau izin kerja Inggris. Prioritaskan brief remote dengan cakupan eksplisit."
+  },
+  {
+    "slug": "artstation-jobs",
+    "name": "ArtStation Jobs",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Design",
+      "Game Development",
+      "Audio & Video"
+    ],
+    "website": "https://www.artstation.com/jobs",
+    "description": "Lowongan game art, 3D, visual effects, dan produksi kreatif dari ArtStation.",
+    "caution": "Buka listing remote dan cocokkan portfolio dengan pipeline atau engine studio tersebut."
+  },
+  {
+    "slug": "productionhub",
+    "name": "ProductionHUB",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Audio & Video",
+      "Design"
+    ],
+    "website": "https://www.productionhub.com/jobs",
+    "description": "Lowongan produksi video dan pascaproduksi, termasuk proyek editing yang dapat dikerjakan jarak jauh.",
+    "caution": "Utamakan editing dan post-production. Banyak pekerjaan produksi membutuhkan lokasi syuting tertentu."
+  },
+  {
+    "slug": "soundbetter",
+    "name": "SoundBetter",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Audio & Video"
+    ],
+    "website": "https://soundbetter.com/s/freelance-sound-engineer-jobs",
+    "description": "Marketplace musisi, produser, mixer, dan engineer yang bisa mengerjakan file audio secara remote.",
+    "caution": "Sepakati jumlah revisi, stems, kredit, hak master, dan pembayaran sebelum menyerahkan file final."
+  },
+  {
+    "slug": "voices",
+    "name": "Voices",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Audio & Video"
+    ],
+    "website": "https://www.voices.com/talent",
+    "description": "Marketplace voice-over dengan profil bahasa, demo suara, dan casting untuk proyek audio.",
+    "caution": "Baca fitur akun gratis dan paket audition. Perinci durasi, wilayah lisensi, dan hak pemakaian suara."
+  },
+  {
+    "slug": "voice123",
+    "name": "Voice123",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Audio & Video"
+    ],
+    "website": "https://voice123.com/voice-acting-jobs",
+    "description": "Pekerjaan pengisi suara dengan brief dari klien dan pencocokan demo suara.",
+    "caution": "Sesuaikan demo dengan bahasa serta karakter yang diminta. Cek opsi Secure Payment dan pastikan lisensi penggunaan jelas."
+  },
+  {
+    "slug": "codeable",
+    "name": "Codeable",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development"
+    ],
+    "website": "https://www.codeable.io/freelancers/",
+    "description": "Jaringan spesialis WordPress untuk troubleshooting, migrasi, dan pengembangan custom.",
+    "caution": "Siapkan portofolio WordPress dan WooCommerce. Cek apakah aplikasi sedang dibuka serta persyaratan seleksi.",
+    "source": "https://help.codeable.io/en/articles/1143592-codeable-expert-vetting-process"
+  },
+  {
+    "slug": "lemon-io",
+    "name": "Lemon.io",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Periksa ketentuan",
+    "categories": [
+      "Development",
+      "Data"
+    ],
+    "website": "https://lemon.io/for-developers/",
+    "description": "Matching developer berpengalaman dengan startup melalui proses vetting.",
+    "caution": "Cek negara yang sedang direkrut dan kebutuhan jam overlap. Persetujuan profil mengikuti demand teknologi."
+  },
+  {
+    "slug": "turing",
+    "name": "Turing",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Data",
+      "AI Training"
+    ],
+    "website": "https://www.turing.com/jobs",
+    "description": "Peluang remote engineer dan beberapa proyek AI dengan asesmen sebelum matching.",
+    "caution": "Periksa pembukaan posisi, durasi kontrak, dan jumlah jam minimum sebelum mengambil asesmen."
+  },
+  {
+    "slug": "a-team",
+    "name": "A.Team",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Periksa ketentuan",
+    "categories": [
+      "Development",
+      "Design",
+      "Product",
+      "Data"
+    ],
+    "website": "https://www.a.team/join",
+    "description": "Jaringan pembangun produk yang merakit tim untuk proyek pengembangan remote.",
+    "caution": "Tampilkan peran dan hasil dalam proyek tim. Periksa cek lokasi, jam, dan kontrak setiap misi."
+  },
+  {
+    "slug": "braintrust",
+    "name": "Braintrust",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Product",
+      "Design",
+      "Data"
+    ],
+    "website": "https://www.usebraintrust.com/jobs",
+    "description": "Jaringan talent untuk proyek teknologi dan peran produk, dengan jalur lamaran per listing.",
+    "caution": "Pisahkan lowongan yang terbuka geografis dari peran yang butuh otorisasi kerja lokal.",
+    "source": "https://support.usebraintrust.com/hc/en-us/articles/14302783527447-Guide-Getting-a-Job-on-Braintrust"
+  },
+  {
+    "slug": "andela",
+    "name": "Andela",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Data",
+      "Product"
+    ],
+    "website": "https://www.andela.com/for-talent",
+    "description": "Jaringan talent software dan data untuk engagement dengan perusahaan internasional.",
+    "caution": "Bandingkan lokasi rekrutmen Andela dengan lokasi kontrak klien dan pastikan jam overlap."
+  },
+  {
+    "slug": "python-job-board",
+    "name": "Python Job Board",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Data"
+    ],
+    "website": "https://www.python.org/jobs/",
+    "description": "Papan dari ekosistem Python dengan pekerjaan pengembangan, data, dan infrastruktur.",
+    "caution": "Cek penanda remote, lokasi, dan batas waktu lamaran. Hubungi perusahaan melalui instruksi di posting."
+  },
+  {
+    "slug": "x-team",
+    "name": "X-Team",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Periksa ketentuan",
+    "categories": [
+      "Development",
+      "Data"
+    ],
+    "website": "https://x-team.com/careers",
+    "description": "Jaringan developer dengan jalur rekrutmen untuk penugasan pengembangan software pada tim remote.",
+    "caution": "Cek stack, senioritas, dan negara spesifik pada peran yang sedang aktif sebelum mendaftar."
+  },
+  {
+    "slug": "dice",
+    "name": "Dice",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Data",
+      "Cybersecurity",
+      "Product"
+    ],
+    "website": "https://www.dice.com/jobs",
+    "description": "Bursa kerja teknologi dengan filter remote, terutama untuk pasar Amerika Serikat.",
+    "caution": "Banyak lowongan mensyaratkan izin kerja AS atau skema kontrak lokal. Gunakan filter lokasi sebelum membaca detail."
+  },
+  {
+    "slug": "built-in",
+    "name": "Built In",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Design",
+      "Product",
+      "Data",
+      "Sales"
+    ],
+    "website": "https://builtin.com/jobs/remote",
+    "description": "Lowongan remote perusahaan teknologi dengan kategori dan profil perusahaan.",
+    "caution": "Sebagian besar peluang mencantumkan batas lokasi di Amerika Serikat. Periksa wilayah pada judul dan detail."
+  },
+  {
+    "slug": "wordpress-jobs",
+    "name": "WordPress Jobs",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Design",
+      "Writing"
+    ],
+    "website": "https://jobs.wordpress.net/",
+    "description": "Papan resmi ekosistem WordPress untuk pengembangan, dukungan, dan pekerjaan kreatif terkait situs.",
+    "caution": "Cari listing remote dengan brief jelas. Negosiasikan kontrak dan milestone langsung dengan pemasang iklan."
+  },
+  {
+    "slug": "ruby-on-remote",
+    "name": "Ruby on Remote",
+    "kind": "remote",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development"
+    ],
+    "website": "https://rubyonremote.com/",
+    "description": "Papan kerja remote yang berfokus pada Ruby dan Ruby on Rails.",
+    "caution": "Cocokkan negara yang diterima, versi Rails, fokus maintenance, serta jam kerja yang diminta."
+  },
+  {
+    "slug": "golang-cafe",
+    "name": "Golang Cafe",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development"
+    ],
+    "website": "https://golang.cafe/Remote-Golang-Jobs.html",
+    "description": "Papan kerja untuk engineer Go dengan halaman khusus posisi remote.",
+    "caution": "Baca kebutuhan cloud, infrastruktur, dan sistem terdistribusi serta zona waktu pada masing-masing posisi."
+  },
+  {
+    "slug": "tech-jobs-for-good",
+    "name": "Tech Jobs for Good",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Data",
+      "Design",
+      "Product",
+      "Sustainability"
+    ],
+    "website": "https://techjobsforgood.com/",
+    "description": "Pekerjaan teknologi di organisasi dampak sosial, termasuk nonprofit dan tim produk.",
+    "caution": "Saring lokasi remote pada setiap listing. Banyak employer hanya dapat mempekerjakan kandidat di AS."
+  },
+  {
+    "slug": "dataannotation",
+    "name": "DataAnnotation",
+    "kind": "task",
+    "regions": [
+      "Amerika Utara",
+      "Inggris",
+      "Australia & Selandia Baru"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "AI Training",
+      "Writing",
+      "Data",
+      "Development"
+    ],
+    "website": "https://www.dataannotation.tech/",
+    "description": "Pekerjaan evaluasi AI dengan asesmen awal, termasuk jalur coding dan bahasa.",
+    "caution": "Pendaftaran aktif berfokus pada negara tertentu. Kandidat Indonesia perlu mengecek apakah negaranya sudah dibuka sebelum mengikuti asesmen."
+  },
+  {
+    "slug": "outlier",
+    "name": "Outlier",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "AI Training",
+      "Writing",
+      "Data",
+      "Development"
+    ],
+    "website": "https://outlier.ai/",
+    "description": "Proyek evaluasi model AI untuk penulis, coder, dan ahli bidang tertentu.",
+    "caution": "Lamar posisi yang menyebut negara atau bahasa yang sesuai. Cek rate proyek dan tahapan onboarding berbayar.",
+    "source": "https://outlier.ai/faq"
+  },
+  {
+    "slug": "telus-ai-community",
+    "name": "TELUS Digital AI Community",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "AI Training",
+      "Data",
+      "Translation"
+    ],
+    "website": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs",
+    "description": "Lowongan penilaian pencarian, data, dan proyek AI per negara dan bahasa.",
+    "caution": "Cari proyek Indonesian di portal resmi. Baca jam minimum dan kebutuhan domisili pada tiap posisi."
+  },
+  {
+    "slug": "rws-trainai",
+    "name": "RWS TrainAI",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "AI Training",
+      "Data",
+      "Translation"
+    ],
+    "website": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/",
+    "description": "Komunitas proyek data AI untuk anotasi, pengumpulan data, dan evaluasi bahasa.",
+    "caution": "Periksa identitas pengirim undangan, durasi proyek, dan ketentuan data yang akan kamu serahkan."
+  },
+  {
+    "slug": "welo-data",
+    "name": "Welo Data",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "AI Training",
+      "Data",
+      "Translation"
+    ],
+    "website": "https://jobs.lever.co/weloglobal/?workplaceType=remote",
+    "description": "Peluang data dan evaluasi AI serta pekerjaan lokalisasi melalui kanal karier Welocalize.",
+    "caution": "Cari label Welo Data dan locale Indonesia jika tersedia. Pisahkan tugas kontrak dari posisi staf.",
+    "source": "https://welodata.zendesk.com/hc/en-us/articles/53580029056532-Initial-Recruitment-F-A-Q"
+  },
+  {
+    "slug": "crowdgen",
+    "name": "Appen Experts",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "AI Training",
+      "Data",
+      "Translation"
+    ],
+    "website": "https://appenexperts.com/",
+    "description": "Platform kontributor Appen, sebelumnya CrowdGen, untuk proyek evaluasi model dan data AI.",
+    "caution": "Baca syarat kualifikasi, nilai tugas, dan periode pencairan masing-masing proyek. Volume tugas dapat berubah."
+  },
+  {
+    "slug": "oneforma",
+    "name": "OneForma",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "AI Training",
+      "Data",
+      "Translation"
+    ],
+    "website": "https://www.oneforma.com/projects/",
+    "description": "Proyek anotasi, pengujian, pengumpulan data, transkripsi, dan penerjemahan dari Centific.",
+    "caution": "Cek syarat bahasa, perangkat, sertifikasi, dan metode pembayaran sebelum mengunggah data."
+  },
+  {
+    "slug": "dataforce",
+    "name": "DataForce by TransPerfect",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Data",
+      "AI Training",
+      "Translation"
+    ],
+    "website": "https://dataforcecommunity.transperfect.com/",
+    "description": "Komunitas kontributor untuk pengumpulan serta evaluasi data dan proyek bahasa.",
+    "caution": "Saring proyek remote dan cek izin penggunaan audio atau gambar yang diminta sebelum berpartisipasi."
+  },
+  {
+    "slug": "utest",
+    "name": "uTest",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "QA & Testing"
+    ],
+    "website": "https://www.utest.com/",
+    "description": "Crowdtesting aplikasi dengan siklus uji, laporan bug, dan tugas yang disetujui.",
+    "caution": "Lengkapi daftar perangkat dan cek payout tiap siklus. Duplikat atau laporan yang ditolak dapat tidak dibayar."
+  },
+  {
+    "slug": "test-io",
+    "name": "Test IO",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "QA & Testing"
+    ],
+    "website": "https://test.io/company/become-a-tester",
+    "description": "Crowdtesting aplikasi dan situs dengan undangan siklus berdasarkan profil serta perangkat.",
+    "caution": "Perhatikan kriteria keparahan dan reproduksi bug. Periksa tugas yang dibayar dan nominalnya sebelum mulai."
+  },
+  {
+    "slug": "testlio",
+    "name": "Testlio",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "QA & Testing"
+    ],
+    "website": "https://www.testlio.com/join-the-community",
+    "description": "Jaringan freelance QA dengan pengujian terjadwal untuk perangkat dan pasar yang berbeda.",
+    "caution": "Bangun profil perangkat dan kemampuan QA. Kebutuhan perangkat, zona waktu, dan jadwal mengikuti tiap engagement.",
+    "source": "https://support.testlio.com/support/solutions/articles/39000006850-becoming-a-freelancer"
+  },
+  {
+    "slug": "usertesting",
+    "name": "UserTesting",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "UX Research",
+      "QA & Testing"
+    ],
+    "website": "https://www.usertesting.com/get-paid-to-test",
+    "description": "Studi pengalaman pengguna dan usability testing dengan bayaran untuk tes yang memenuhi syarat.",
+    "caution": "Tinjau dukungan negara, PayPal, dan izin rekaman layar. Penyaringan awal tidak menjamin peserta terpilih."
+  },
+  {
+    "slug": "user-interviews",
+    "name": "User Interviews",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "UX Research"
+    ],
+    "website": "https://www.userinterviews.com/hello",
+    "description": "Studi riset produk dan wawancara pengguna dengan insentif yang ditetapkan pada studi.",
+    "caution": "Beberapa negara tidak didukung untuk studi umum. Cek lokasi, format insentif dan pihak yang mengirimnya sebelum melamar."
+  },
+  {
+    "slug": "respondent",
+    "name": "Respondent",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "UX Research"
+    ],
+    "website": "https://www.respondent.io/become-a-participant",
+    "description": "Wawancara riset profesional dan studi pengguna dengan seleksi berdasarkan profil.",
+    "caution": "Cek apakah peneliti menerima negara dan profesimu serta bentuk insentif dan potongan yang berlaku."
+  },
+  {
+    "slug": "prolific",
+    "name": "Prolific",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "UX Research"
+    ],
+    "website": "https://www.prolific.com/participants",
+    "description": "Studi akademik dan riset produk dengan kriteria peserta, waktu, dan insentif yang dicantumkan.",
+    "caution": "Negara yang didukung terbatas. Periksa kelayakan domisili Indonesia dan status waitlist pada pusat bantuan sebelum mendaftar."
+  },
+  {
+    "slug": "preply",
+    "name": "Preply",
+    "kind": "tutor",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Teaching & Education",
+      "Translation"
+    ],
+    "website": "https://preply.com/en/teach",
+    "description": "Marketplace tutor bahasa dengan profil, penjadwalan, dan kelas video.",
+    "caution": "Hitung komisi untuk trial dan pelajaran berikutnya. Cek metode pencairan yang tersedia di domisilimu."
+  },
+  {
+    "slug": "italki",
+    "name": "italki",
+    "kind": "tutor",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Teaching & Education",
+      "Translation"
+    ],
+    "website": "https://teach.italki.com/",
+    "description": "Marketplace pengajaran bahasa dengan profil pengajar dan pelajaran satu lawan satu.",
+    "caution": "Cek penerimaan pengajar per bahasa dan peran. Persiapkan video perkenalan serta bukti kualifikasi saat diminta."
+  },
+  {
+    "slug": "cambly",
+    "name": "Cambly",
+    "kind": "tutor",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Teaching & Education"
+    ],
+    "website": "https://www.cambly.com/english/tutors",
+    "description": "Pengajaran bahasa Inggris melalui percakapan video untuk pelajar dewasa atau anak.",
+    "caution": "Pastikan syarat kemahiran bahasa dan status penerimaan tutor. Periksa struktur bayaran berdasarkan waktu mengajar."
+  },
+  {
+    "slug": "amazingtalker",
+    "name": "AmazingTalker",
+    "kind": "tutor",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Teaching & Education",
+      "Translation"
+    ],
+    "website": "https://en.amazingtalker.com/apply-to-teach/english",
+    "description": "Tutor bahasa dan pelajaran online dengan pengaturan jadwal dan tarif dari profil pengajar.",
+    "caution": "Periksa proses seleksi, potongan pendapatan, dan harga trial sebelum menetapkan tarif."
+  },
+  {
+    "slug": "superprof-id",
+    "name": "Superprof Indonesia",
+    "kind": "tutor",
+    "regions": [
+      "Indonesia"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Teaching & Education"
+    ],
+    "website": "https://www.superprof.co.id/rekrutmen/",
+    "description": "Direktori pengajar privat lokal untuk bahasa, pelajaran sekolah, dan berbagai keterampilan online.",
+    "caution": "Tandai ketersediaan kelas online. Sepakati metode pembayaran, ketentuan pembatalan, dan format pelajaran dengan murid."
+  },
+  {
+    "slug": "proz",
+    "name": "ProZ.com",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Translation",
+      "Writing"
+    ],
+    "website": "https://www.proz.com/translation-jobs/",
+    "description": "Board penerjemahan dan interpretasi, dengan profil profesional pasangan bahasa dan spesialisasi.",
+    "caution": "Gunakan riwayat klien serta Blue Board untuk riset. Kontrak dan jadwal invoice biasanya disepakati langsung."
+  },
+  {
+    "slug": "blend",
+    "name": "BLEND",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Translation",
+      "Writing",
+      "Audio & Video"
+    ],
+    "website": "https://freelancers.getblend.com/recruitment/",
+    "description": "Jalur pendaftaran penerjemah, editor, dan pengisi suara untuk proyek lokalisasi.",
+    "caution": "Periksa apakah rekrutmen untuk pasangan bahasa dan bidangmu sedang dibuka. Seleksi mengikuti kebutuhan proyek."
+  },
+  {
+    "slug": "gengo",
+    "name": "Gengo",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Translation",
+      "Writing"
+    ],
+    "website": "https://gengo.com/translators/",
+    "description": "Marketplace penerjemahan dengan tes per pasangan bahasa dan order yang dapat diklaim.",
+    "caution": "Cek apakah tes untuk pasangan bahasa sedang tersedia. Volume order dan rate berbeda menurut bahasa dan tingkat."
+  },
+  {
+    "slug": "smartcat",
+    "name": "Smartcat",
+    "kind": "marketplace",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Translation",
+      "Writing"
+    ],
+    "website": "https://www.smartcat.com/marketplace/",
+    "description": "Marketplace lokalisasi yang mengaitkan profil linguis dengan workflow penerjemahan dan pembayaran.",
+    "caution": "Periksa apakah klien menggunakan pembayaran Smartcat dan konfirmasi fee pencairan serta mata uang kontrak."
+  },
+  {
+    "slug": "rev",
+    "name": "Rev",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Transcription",
+      "Translation",
+      "Audio & Video"
+    ],
+    "website": "https://www.rev.com/freelancers",
+    "description": "Kontrak transkripsi, subtitle, dan caption dengan tes keterampilan sebelum mengambil file.",
+    "caution": "Negara yang diterima berbeda per fungsi. Cek daftar kelayakan dan antrean aplikasi resmi sebelum meluangkan waktu."
+  },
+  {
+    "slug": "gotranscript",
+    "name": "GoTranscript",
+    "kind": "task",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Transcription",
+      "Translation",
+      "Audio & Video"
+    ],
+    "website": "https://gotranscript.com/transcription-jobs",
+    "description": "Transkripsi dan pekerjaan bahasa dengan pendaftaran per bahasa serta tes awal.",
+    "caution": "Cek penerimaan untuk bahasa Indonesia. Gunakan jalur resmi dan hindari tawaran membeli akun."
+  },
+  {
+    "slug": "reedsy",
+    "name": "Reedsy",
+    "kind": "network",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Freemium",
+    "categories": [
+      "Writing",
+      "Design",
+      "Translation"
+    ],
+    "website": "https://reedsy.com/join-our-community",
+    "description": "Marketplace profesional penerbitan buku, termasuk editor, desainer sampul, dan pemasar buku.",
+    "caution": "Kurasi selektif. Siapkan judul terbit, peran profesional, dan contoh pekerjaan spesifik sesuai jenis layanan."
+  },
+  {
+    "slug": "freelancewriting-com",
+    "name": "FreelanceWriting.com",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Writing",
+      "Marketing"
+    ],
+    "website": "https://www.freelancewriting.com/writer-jobs/",
+    "description": "Papan peluang freelance writing, editing, copywriting, dan content marketing.",
+    "caution": "Telusuri sumber asli lowongan. Bedakan pekerjaan berbayar dari undangan kontribusi dan iklan yang sudah ditutup."
+  },
+  {
+    "slug": "mediabistro",
+    "name": "Mediabistro",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Writing",
+      "Marketing",
+      "Audio & Video"
+    ],
+    "website": "https://www.mediabistro.com/jobs",
+    "description": "Papan kerja media, komunikasi, pemasaran, dan editorial dengan pilihan remote.",
+    "caution": "Periksa waktu publikasi dan terapkan kata remote. Cari perusahaan asli sebelum menyerahkan sampel atau data pribadi."
+  },
+  {
+    "slug": "idealist",
+    "name": "Idealist",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Teaching & Education",
+      "Management",
+      "Marketing",
+      "Writing"
+    ],
+    "website": "https://www.idealist.org/en/jobs?locationType=REMOTE",
+    "description": "Lowongan remote di organisasi sosial, nonprofit, pendidikan, dan pengembangan komunitas.",
+    "caution": "Gunakan halaman Jobs untuk pekerjaan. Pisahkan hasil dari Volunteer dan periksa domisili serta gaji yang dicantumkan."
+  },
+  {
+    "slug": "climatebase",
+    "name": "Climatebase",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Development",
+      "Data",
+      "Marketing",
+      "Finance",
+      "Sustainability"
+    ],
+    "website": "https://climatebase.org/jobs",
+    "description": "Bursa kerja iklim dan energi dengan filter jenis kerja dan lokasi.",
+    "caution": "Cek apakah posisi berpola full remote, sementara, atau butuh pekerjaan lapangan. Fellowship punya jalur terpisah."
+  },
+  {
+    "slug": "efinancialcareers",
+    "name": "eFinancialCareers",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Finance",
+      "Data",
+      "Development",
+      "Management"
+    ],
+    "website": "https://www.efinancialcareers.com/jobs",
+    "description": "Bursa spesialis keuangan, fintech, risk, dan compliance dengan pencarian remote.",
+    "caution": "Cari kata remote dalam fungsi yang relevan. Pekerjaan dengan kewenangan teregulasi bisa dibatasi negara."
+  },
+  {
+    "slug": "lawjobs",
+    "name": "Lawjobs.com",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Legal",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://lawjobs.com/",
+    "description": "Bursa kerja hukum untuk lawyer, staf legal, dan paralegal, terutama di Amerika Serikat.",
+    "caution": "Cari remote dan bedakan persyaratan lisensi profesi serta hak kerja lokal. Cek employer sebelum mengirim dokumen."
+  },
+  {
+    "slug": "healthcarejobsite",
+    "name": "HealthcareJobSite",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Healthcare",
+      "Admin & Virtual Assistance"
+    ],
+    "website": "https://www.healthcarejobsite.com/",
+    "description": "Pencarian lowongan layanan kesehatan, administrasi medis, dan pekerjaan klinis di pasar AS.",
+    "caution": "Cari peran remote langsung dari employer. Periksa izin praktik dan persyaratan negara bagian sebelum melamar."
+  },
+  {
+    "slug": "robert-half",
+    "name": "Robert Half",
+    "kind": "board",
+    "regions": [
+      "Amerika Utara"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Finance",
+      "Legal",
+      "Customer Support",
+      "Admin & Virtual Assistance",
+      "Development"
+    ],
+    "website": "https://www.roberthalf.com/us/en/jobs",
+    "description": "Lowongan remote dari perusahaan staffing untuk akuntansi, legal, administrasi, dan teknologi.",
+    "caution": "Halaman AS umumnya mengikuti persyaratan lokasi dan hak kerja AS. Lanjutkan aplikasi hanya lewat kanal resmi."
+  },
+  {
+    "slug": "support-driven",
+    "name": "Support Driven",
+    "kind": "board",
+    "regions": [
+      "Internasional"
+    ],
+    "pricing": "Gratis",
+    "categories": [
+      "Customer Support",
+      "Management"
+    ],
+    "website": "https://jobs.supportdriven.com/",
+    "description": "Papan kerja dari komunitas customer support, termasuk customer success dan support operations.",
+    "caution": "Saring peran remote dan periksa cakupan zona waktu serta kebutuhan bahasa sebelum melamar."
+  }
+]

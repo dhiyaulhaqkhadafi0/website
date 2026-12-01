@@ -1,4 +1,6 @@
 import { editorialFor, type PlatformEditorial } from "./freelance-platform-details";
+import { affiliatePrograms, directoryOrder } from "./freelance-directory-curation";
+import { additionalPlatforms } from "./freelance-directory-expansion";
 import logos from "./platform-logos.json";
 export interface FreelancePlatform extends PlatformEditorial {
   slug: string; name: string; description: string; website: string;
@@ -8,6 +10,8 @@ export interface FreelancePlatform extends PlatformEditorial {
   howItWorks: string; forWhom: string; pros: string[]; considerations: string[];
   startSteps: string[]; notes: string; sources: { label: string; url: string }[];
   logo?: { path: string; source: string };
+  paymentNote?: string;
+  affiliateTrigger?: string;
   affiliate: { status: "none" | "available" | "pending" | "active"; affiliateUrl?: string; verifiedAt?: string; disclosureRequired: boolean };
 }
 type Seed = Pick<FreelancePlatform, "slug" | "name" | "description" | "website" | "type" | "categories" | "pricing" | "pricingNote" | "opportunityTypes" | "howItWorks" | "forWhom" | "pros" | "considerations"> & { source: string; checkedAt?: string };
@@ -21,7 +25,7 @@ function platform(seed: Seed): FreelancePlatform {
     notes: "Ringkasan berdasarkan informasi publik dari platform, bukan pengalaman penggunaan langsung atau jaminan diterima. Cakupan internasional tidak berarti setiap peluang menerima pelamar dari Indonesia. Level mengikuti persyaratan masing-masing listing.",
     sources: [{ label: "Informasi resmi platform", url: source }, ...(source !== seed.website ? [{ label: "Situs resmi & cara kerja", url: seed.website }] : [])] };
 }
-export const FREELANCE_PLATFORMS: FreelancePlatform[] = [
+const originalPlatforms: FreelancePlatform[] = [
   platform({ slug: "we-work-remotely", name: "We Work Remotely", website: "https://weworkremotely.com", type: "Remote Job Board", categories: ["Development", "Design", "Marketing", "Customer Support"], pricing: "Freemium", pricingNote: "Basic gratis untuk menjelajah dan menyimpan. Aplikasi tanpa batas memerlukan Pro; sebagian listing mengizinkan aplikasi langsung. Periksa komitmen dan pembaruan langganan.", opportunityTypes: ["Full-time", "Contract"], description: "Papan peluang remote lintas bidang dengan filter wilayah dan kategori.", howItWorks: "Buat akun, pilih wilayah dan kategori, lalu baca persyaratan dan jalur aplikasi pada listing.", forWhom: "Pencari peran remote yang siap menyaring batasan negara dan zona waktu.", pros: ["Kategori remote yang mudah ditelusuri.", "Preferensi wilayah membantu mempersempit pencarian."], considerations: ["Remote tetap dapat dibatasi negara atau zona waktu.", "Akses aplikasi bergantung pada listing dan paket akun."], source: "https://weworkremotely.com/frequently-asked-questions" }),
   platform({ slug: "contra", name: "Contra", website: "https://contra.com", type: "Freelance Platform", categories: ["Design", "Development", "Writing", "Marketing"], pricing: "Freemium", pricingNote: "Ada paket Free dan Pro. Klaim tanpa komisi tidak berarti semua transaksi bebas biaya: pembayaran client, metode pencairan, dan penyedia pembayaran dapat dikenai biaya.", opportunityTypes: ["Freelance", "Contract"], description: "Profil karya, peluang independen, kontrak, dan pembayaran dalam satu platform.", howItWorks: "Tampilkan proyek di profil, temukan peluang kontrak, dan kelola kesepakatan serta pembayaran melalui platform.", forWhom: "Profesional independen yang ingin menjadikan karya sebagai titik awal percakapan client.", pros: ["Profil berorientasi karya.", "Kontrak dan pembayaran tersedia dalam alur yang sama."], considerations: ["Peluang dan visibilitas berbeda antara Free dan Pro.", "Baca biaya transaksi serta pencairan sesuai metode yang dipakai."], source: "https://contra.com/pricing" }),
   platform({ slug: "problogger", name: "ProBlogger", website: "https://problogger.com/jobs/", type: "Writing Job Board", categories: ["Writing", "Marketing"], pricing: "Gratis", pricingNote: "Menelusuri job board tersedia gratis. Ketentuan kontrak dan pembayaran ditentukan pemberi kerja.", opportunityTypes: ["Freelance", "Contract"], description: "Job board khusus penulisan blog, konten, dan kebutuhan editorial.", howItWorks: "Cari brief penulisan lalu ikuti petunjuk aplikasi dari pengiklan; kontrak dibuat dengan pemberi kerja.", forWhom: "Writer yang memiliki sampel tulisan dan mampu menilai kecocokan niche serta brief.", pros: ["Fokus penulisan memudahkan pencarian niche.", "Brief dapat menjadi bahan riset kebutuhan pasar."], considerations: ["Kualitas brief dan anggaran berbeda-beda.", "Periksa identitas pengiklan, hak atas karya, dan ketentuan revisi."], source: "https://problogger.com/jobs/" }),
@@ -47,6 +51,22 @@ export const FREELANCE_PLATFORMS: FreelancePlatform[] = [
   platform({ slug: "linkedin-jobs", name: "LinkedIn Jobs", website: "https://www.linkedin.com/jobs/", type: "General Job Board", categories: ["Development", "Design", "Writing", "Marketing", "Management"], pricing: "Freemium", pricingNote: "Akun Basic gratis untuk fitur dasar pencarian dan profil. Premium menambah fitur kandidat; kebutuhan upgrade berbeda menurut fitur dan tidak menjamin diterima bekerja.", opportunityTypes: ["Full-time", "Part-time", "Contract"], description: "Pencarian pekerjaan yang terhubung dengan profil profesional dan jaringan perusahaan.", howItWorks: "Saring lokasi dan remote, lalu gunakan Easy Apply atau jalur aplikasi pada situs perusahaan.", forWhom: "Kandidat yang ingin menggabungkan pencarian peran, riset perusahaan, dan jaringan profesional.", pros: ["Profil serta preferensi membantu pencarian peran.", "Ada jalur aplikasi di platform maupun situs perusahaan."], considerations: ["Tidak semua listing remote atau terbuka lintas negara.", "Verifikasi identitas perekrut dan pengaturan privasi profil."], source: "https://www.linkedin.com/help/linkedin/answer/a512279/", checkedAt: "2026-10-03" }),
   platform({ slug: "micro1", name: "micro1", website: "https://www.micro1.ai/experts/opportunities", type: "Talent Network", categories: ["Development", "Data", "AI Training", "Finance", "Legal", "Healthcare"], pricing: "Periksa ketentuan", pricingNote: "Menelusuri peluang dan mendaftar sebagai kandidat dapat dilakukan melalui kanal resmi. Ketersediaan proyek, syarat negara, penilaian skill, kontrak, dan kompensasi tergantung masing-masing posisi. Tidak ada jaminan penerimaan atau penempatan.", opportunityTypes: ["Remote", "Freelance", "Contract"], description: "Peluang kerja remote untuk profesional lintas bidang yang berkontribusi pada pelatihan dan evaluasi sistem AI.", howItWorks: "Telusuri posisi yang sesuai bidangmu, kirim aplikasi, ikuti AI interview atau evaluasi tambahan bila diminta, lalu tunggu keputusan sertifikasi dan matching proyek sesuai kebutuhan klien.", forWhom: "Profesional dengan keahlian yang dapat dibuktikan di engineering, data, finance, hukum, kesehatan, dan bidang lain yang sedang dibutuhkan. Banyak posisi mensyaratkan pengalaman tertentu.", pros: ["Peluang untuk menggunakan keahlian profesional dalam proyek AI.", "Pilihan bidang tidak terbatas pada programming.", "Halaman resmi menjelaskan tahapan aplikasi, AI interview, dan onboarding."], considerations: ["Sertifikasi tidak sama dengan langsung memperoleh proyek berbayar.", "Ketersediaan peluang, negara yang diterima, dan nilai bayaran berbeda pada tiap posisi.", "Program referral tersedia untuk pengundang, tetapi bukan penghasilan yang dijanjikan kepada pelamar."], source: "https://www.micro1.ai/experts", checkedAt: "2026-10-12" }),
 ];
+
+const platformsBySlug = new Map([...originalPlatforms, ...additionalPlatforms].map(p => [p.slug, p]));
+export const FREELANCE_PLATFORMS = directoryOrder.map(slug => {
+  const platform = platformsBySlug.get(slug);
+  if (!platform) throw new Error(`Unknown ranked platform: ${slug}`);
+  return platform;
+});
+
+for (const p of FREELANCE_PLATFORMS) {
+  const program = affiliatePrograms[p.slug];
+  if (program) {
+    p.affiliate = { status: "available", disclosureRequired: false };
+    p.affiliateTrigger = program.trigger;
+    p.sources.push({ label: "Ketentuan program afiliasi", url: program.url });
+  }
+}
 
 // Each dated source remains attributable; editorial tips do not imply hands-on testing.
 const extraSources: Record<string, { label: string; url: string }[]> = {
@@ -80,4 +100,4 @@ export function platformOutbound(p: FreelancePlatform) {
 export function platformAlternatives(p: FreelancePlatform) {
   return p.alternativePlatformSlugs.map(slug => FREELANCE_PLATFORMS.find(item => item.slug === slug)).filter((item): item is FreelancePlatform => Boolean(item && item.slug !== p.slug));
 }
-export const FEATURED_PLATFORMS = FREELANCE_PLATFORMS.slice(0, 3);
+export const FEATURED_PLATFORMS = originalPlatforms.slice(0, 3);
