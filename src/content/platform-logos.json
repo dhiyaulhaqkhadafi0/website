@@ -3,17 +3,105 @@
     "path": "/images/platforms/99designs.webp",
     "source": "https://99designs.com/touch-icon-iphone.png"
   },
+  "a-team": {
+    "path": "/images/platforms/a-team.webp",
+    "source": "https://www.a.team/favicon-light.png"
+  },
+  "amazingtalker": {
+    "path": "/images/platforms/amazingtalker.webp",
+    "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://en.amazingtalker.com&size=128"
+  },
+  "andela": {
+    "path": "/images/platforms/andela.webp",
+    "source": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/69d7b0b0691565e9f3df5b70_256.png"
+  },
   "arc": {
     "path": "/images/platforms/arc.webp",
     "source": "https://assets.arc.dev/icons/apple-touch-icon.png"
+  },
+  "artstation-jobs": {
+    "path": "/images/platforms/artstation-jobs.ico",
+    "source": "https://www.artstation.com/favicon.ico"
+  },
+  "behance-jobs": {
+    "path": "/images/platforms/behance-jobs.webp",
+    "source": "https://www.behance.net/apple-touch-icon.png"
+  },
+  "blend": {
+    "path": "/images/platforms/blend.ico",
+    "source": "https://freelancers.getblend.com/wp-content/uploads/2022/11/favicon-1.ico"
+  },
+  "braintrust": {
+    "path": "/images/platforms/braintrust.webp",
+    "source": "https://www.usebraintrust.com/apple-icon.png?apple-icon.2pteu7pih72c8.png"
+  },
+  "built-in": {
+    "path": "/images/platforms/built-in.webp",
+    "source": "https://static.builtin.com/dist/images/favicon.png"
+  },
+  "cambly": {
+    "path": "/images/platforms/cambly.webp",
+    "source": "https://www.cambly.com/static/images/cambly-favicon.png"
+  },
+  "climatebase": {
+    "path": "/images/platforms/climatebase.webp",
+    "source": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://climatebase.org&size=128"
+  },
+  "codeable": {
+    "path": "/images/platforms/codeable.webp",
+    "source": "https://www.codeable.io/wp-content-new/uploads/2019/10/Logomark-150x150_546c3d16de98d33c4edd6af4ac62ac67.png"
   },
   "contra": {
     "path": "/images/platforms/contra.webp",
     "source": "https://contra.com/static/media/apple-touch-icon.png"
   },
+  "creativepool": {
+    "path": "/images/platforms/creativepool.webp",
+    "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://creativepool.com&size=128"
+  },
+  "crowdgen": {
+    "path": "/images/platforms/crowdgen.webp",
+    "source": "https://i0.wp.com/appenexperts.com/wp-content/uploads/2026/11/android-chrome-512-dark.png?fit=180%2C180&"
+  },
+  "dataannotation": {
+    "path": "/images/platforms/dataannotation.webp",
+    "source": "https://www.dataannotation.tech/webclip.png"
+  },
+  "dataforce": {
+    "path": "/images/platforms/dataforce.webp",
+    "source": "https://dataforcecommunity.transperfect.com/sites/default/files/DF-icon.png"
+  },
+  "dealls": {
+    "path": "/images/platforms/dealls.webp",
+    "source": "https://dealls.com/favicon-192.png"
+  },
+  "designcrowd": {
+    "path": "/images/platforms/designcrowd.ico",
+    "source": "https://www.designcrowd.com/favicon.ico"
+  },
+  "designhill": {
+    "path": "/images/platforms/designhill.ico",
+    "source": "https://www.designhill.com/favicon.ico"
+  },
+  "dice": {
+    "path": "/images/platforms/dice.webp",
+    "source": "https://www.dice.com/dwp-assets/apple-icon.png"
+  },
   "dribbble": {
     "path": "/images/platforms/dribbble.webp",
     "source": "https://dribbble.com/images/apple-touch-icon-precomposed.png"
+  },
+  "dynamite-jobs": {
+    "path": "/images/platforms/dynamite-jobs.webp",
+    "source": "https://cdn.dynamitejobs.com/img/favicon-180.png"
+  },
+  "efinancialcareers": {
+    "path": "/images/platforms/efinancialcareers.webp",
+    "source": "https://cdn.filestackcontent.com/output=format:png/aezUr6K6QHaovaqQb8AF"
+  },
+  "fastwork-id": {
+    "path": "/images/platforms/fastwork-id.webp",
+    "source": "https://jobboard.fastwork.id/favicon.svg"
   },
   "fiverr": {
     "path": "/images/platforms/fiverr.ico",
@@ -27,41 +115,253 @@
     "path": "/images/platforms/freelancer.webp",
     "source": "https://www.f-cdn.com/assets/main/en/assets/app-icons/apple-touch-icon.png"
   },
+  "freelancewriting-com": {
+    "path": "/images/platforms/freelancewriting-com.webp",
+    "source": "https://www.freelancewriting.com/wp-content/uploads/2025/11/favicon-simple-300x300.png"
+  },
+  "gengo": {
+    "path": "/images/platforms/gengo.webp",
+    "source": "https://gengomarketing.wpenginepowered.com/wp-content/uploads/2024/11/gengo-lb.png"
+  },
+  "glints": {
+    "path": "/images/platforms/glints.ico",
+    "source": "https://glints.com/favicon.ico"
+  },
+  "golang-cafe": {
+    "path": "/images/platforms/golang-cafe.webp",
+    "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://golang.cafe&size=128"
+  },
+  "gotranscript": {
+    "path": "/images/platforms/gotranscript.webp",
+    "source": "https://cdn.gotranscript.com/favicon-32x32.png"
+  },
   "gun-io": {
     "path": "/images/platforms/gun-io.webp",
     "source": "https://gun.io/wp-content/uploads/2023/08/cropped-Gun.io-Favicon-180x180.png"
+  },
+  "guru": {
+    "path": "/images/platforms/guru.webp",
+    "source": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://guru.com&size=128"
+  },
+  "healthcarejobsite": {
+    "path": "/images/platforms/healthcarejobsite.webp",
+    "source": "https://d1rdnyrx5i71py.cloudfront.net/template/favicon/healthcarejobsitecom/apple-touch-icon-180x180.png"
   },
   "himalayas": {
     "path": "/images/platforms/himalayas.webp",
     "source": "https://himalayas.app/apple-icon.png?apple-icon.25onb6977ckzx.png"
   },
+  "hubstaff-talent": {
+    "path": "/images/platforms/hubstaff-talent.webp",
+    "source": "https://talent-assets.hubstaff.com/c268b1dc/talent-icon-152-325f1dd847bf91a4e4f7d17827837015df01a4728f7cc753ae9843bf237d771b.png"
+  },
+  "idealist": {
+    "path": "/images/platforms/idealist.webp",
+    "source": "https://www.idealist.org/apple-touch-icon.png"
+  },
+  "indeed-indonesia": {
+    "path": "/images/platforms/indeed-indonesia.ico",
+    "source": "https://id.indeed.com/favicon.ico"
+  },
+  "italki": {
+    "path": "/images/platforms/italki.webp",
+    "source": "https://www.italki.com/favicon.ico"
+  },
+  "jobgether": {
+    "path": "/images/platforms/jobgether.webp",
+    "source": "https://jobgether.com/apple-touch-icon.png"
+  },
   "jobspresso": {
     "path": "/images/platforms/jobspresso.webp",
     "source": "https://jobspresso.co/wp-content/uploads/2015/04/Favicon-iOS.jpg"
+  },
+  "jobstreet": {
+    "path": "/images/platforms/jobstreet.webp",
+    "source": "https://id.jobstreet.com/favicon.ico"
+  },
+  "lawjobs": {
+    "path": "/images/platforms/lawjobs.webp",
+    "source": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://lawjobs.com&size=128"
+  },
+  "lemon-io": {
+    "path": "/images/platforms/lemon-io.webp",
+    "source": "https://lemon.io/wp-content/themes/lemonn/assets/favicon/apple-touch-icon.png"
   },
   "linkedin-jobs": {
     "path": "/images/platforms/linkedin-jobs.ico",
     "source": "https://static.licdn.com/aero-v1/sc/h/al2o9zrvru7aqj8e1x2rzsrca"
   },
+  "mediabistro": {
+    "path": "/images/platforms/mediabistro.webp",
+    "source": "https://www.mediabistro.com/public/favicons/apple-touch-icon.png"
+  },
+  "micro1": {
+    "path": "/images/platforms/micro1.webp",
+    "source": "https://cdn.prod.website-files.com/6a04bd23eb9d40f76dac1249/6a04bd23eb9d40f76dac1ebd_favicon%20(1).png"
+  },
+  "nodesk": {
+    "path": "/images/platforms/nodesk.webp",
+    "source": "https://nodesk.co/icons/apple-touch-icon.0d9ed4deb1fa4dc7d349020af0ce0743b7e7ae6168486680edcf481025c1e9f6.png"
+  },
+  "oneforma": {
+    "path": "/images/platforms/oneforma.webp",
+    "source": "https://www.oneforma.com/app/uploads/2026/06/oneforma-fmark-300x300.png"
+  },
+  "outlier": {
+    "path": "/images/platforms/outlier.webp",
+    "source": "https://framerusercontent.com/images/jmyE1tA0fo4HY3Y8PG7zYFmvNw.svg"
+  },
   "peopleperhour": {
     "path": "/images/platforms/peopleperhour.ico",
     "source": "https://www.peopleperhour.com/favicon.ico"
+  },
+  "preply": {
+    "path": "/images/platforms/preply.webp",
+    "source": "https://static.preply.com/ds/icons/rebrand-23-v0/icon-180.png"
   },
   "problogger": {
     "path": "/images/platforms/problogger.ico",
     "source": "https://problogger.com/favicon.ico"
   },
+  "productionhub": {
+    "path": "/images/platforms/productionhub.ico",
+    "source": "https://www.productionhub.com/favicon.ico"
+  },
+  "projects-co-id": {
+    "path": "/images/platforms/projects-co-id.ico",
+    "source": "https://projects.co.id/favicon.ico"
+  },
+  "prolific": {
+    "path": "/images/platforms/prolific.ico",
+    "source": "https://www.prolific.com/favicon.ico?favicon.0jbyagsnxr3pu.ico"
+  },
+  "proz": {
+    "path": "/images/platforms/proz.webp",
+    "source": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://proz.com&size=128"
+  },
+  "python-job-board": {
+    "path": "/images/platforms/python-job-board.webp",
+    "source": "https://www.python.org/static/apple-touch-icon-144x144-precomposed.png"
+  },
+  "reedsy": {
+    "path": "/images/platforms/reedsy.webp",
+    "source": "https://assets-cdn.reedsy.com/assets/icons/favicon/apple-touch-icon-1b26a799a9ce7c1a525247fe47861d5b8717fa36ae8a9349f42af3eb18c38e4a.png"
+  },
+  "remote-co": {
+    "path": "/images/platforms/remote-co.webp",
+    "source": "https://assets.remote.co/blobcontent/rmc/images/favicon.png"
+  },
+  "remote-com-jobs": {
+    "path": "/images/platforms/remote-com-jobs.webp",
+    "source": "https://remote.com/jobs/icon.png?5232c9e5e9ff2e4a"
+  },
   "remote-ok": {
     "path": "/images/platforms/remote-ok.webp",
     "source": "https://remoteok.com/assets/apple-icon-57x57.png?2"
+  },
+  "remote-rocketship": {
+    "path": "/images/platforms/remote-rocketship.webp",
+    "source": "https://www.remoterocketship.com/apple-touch-icon.png"
+  },
+  "remotive": {
+    "path": "/images/platforms/remotive.webp",
+    "source": "https://remotive.com/remotive_website_layout/static/src/img/apple-touch-icon.png"
+  },
+  "respondent": {
+    "path": "/images/platforms/respondent.webp",
+    "source": "https://www.respondent.io/favicon.svg?v=2026-10-14b"
+  },
+  "rev": {
+    "path": "/images/platforms/rev.webp",
+    "source": "https://cdn.prod.website-files.com/65dd0e80788a2f545d95cd65/65faf5f97edb77ea176b4634_logo-large.png"
+  },
+  "robert-half": {
+    "path": "/images/platforms/robert-half.webp",
+    "source": "https://www.roberthalf.com/content/dam/roberthalf/favicon.png"
+  },
+  "ruby-on-remote": {
+    "path": "/images/platforms/ruby-on-remote.webp",
+    "source": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://rubyonremote.com&size=128"
+  },
+  "rws-trainai": {
+    "path": "/images/platforms/rws-trainai.webp",
+    "source": "https://www.rws.com/icons/apple-touch-icon_rws.png"
+  },
+  "smartcat": {
+    "path": "/images/platforms/smartcat.webp",
+    "source": "https://www.smartcat.com/promo_icons/global/apple-touch-icon.png"
+  },
+  "soundbetter": {
+    "path": "/images/platforms/soundbetter.webp",
+    "source": "https://soundbetter.com/apple-touch-icon.png"
+  },
+  "sribu": {
+    "path": "/images/platforms/sribu.webp",
+    "source": "https://go.sribu.com/shared/assets/cropped-Icon-Socmed-46-1-180x180.png"
+  },
+  "superprof-id": {
+    "path": "/images/platforms/superprof-id.ico",
+    "source": "https://www.superprof.co.id/favicon.ico"
+  },
+  "support-driven": {
+    "path": "/images/platforms/support-driven.webp",
+    "source": "https://images.squarespace-cdn.com/content/v1/6138f98581280d7acb328350/be0a4e1f-333b-44bd-b43e-ef59fc36f68c/favicon.ico?format=100w"
+  },
+  "tech-jobs-for-good": {
+    "path": "/images/platforms/tech-jobs-for-good.webp",
+    "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://techjobsforgood.com&size=128"
+  },
+  "telus-ai-community": {
+    "path": "/images/platforms/telus-ai-community.webp",
+    "source": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://telusdigital.com&size=128"
+  },
+  "test-io": {
+    "path": "/images/platforms/test-io.webp",
+    "source": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://test.io&size=128"
+  },
+  "testlio": {
+    "path": "/images/platforms/testlio.webp",
+    "source": "https://cdn.prod.website-files.com/6964fa7c3df53a62bf82cdbd/6964fcdccccb98167ffcba02_Avatar-testlio-256.svg"
+  },
+  "the-dots": {
+    "path": "/images/platforms/the-dots.webp",
+    "source": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://the-dots.com&size=128"
   },
   "toptal": {
     "path": "/images/platforms/toptal.ico",
     "source": "https://www.toptal.com/favicon.ico"
   },
+  "truelancer": {
+    "path": "/images/platforms/truelancer.webp",
+    "source": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://truelancer.com&size=128"
+  },
+  "turing": {
+    "path": "/images/platforms/turing.ico",
+    "source": "https://www.turing.com/favicon.ico"
+  },
   "upwork": {
     "path": "/images/platforms/upwork.ico",
     "source": "https://www.upwork.com/favicon.ico"
+  },
+  "user-interviews": {
+    "path": "/images/platforms/user-interviews.webp",
+    "source": "https://cdn.prod.website-files.com/59ace8427353c50001765cbd/64b04e2ae881e0c83961a0d0_webclip.png"
+  },
+  "usertesting": {
+    "path": "/images/platforms/usertesting.webp",
+    "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://usertesting.com&size=128"
+  },
+  "utest": {
+    "path": "/images/platforms/utest.webp",
+    "source": "https://www.utest.com/utest-static/apple-touch-icon-114x114.png"
+  },
+  "voice123": {
+    "path": "/images/platforms/voice123.webp",
+    "source": "https://voice123.com/static/pwa/apple-touch-icon-180.png"
+  },
+  "voices": {
+    "path": "/images/platforms/voices.webp",
+    "source": "https://static.voices.com/wp-mainsite/uploads/20260624132257/Favicon_Voices_WhiteOnBlue-2.png"
   },
   "we-work-remotely": {
     "path": "/images/platforms/we-work-remotely.ico",
@@ -71,12 +371,32 @@
     "path": "/images/platforms/wellfound.ico",
     "source": "https://reach.wellfound.com/assets/favicon-e42a577e2f467509d228c4411d236f4e8b3085565860374f06710f3fffab4808.ico"
   },
+  "welo-data": {
+    "path": "/images/platforms/welo-data.webp",
+    "source": "https://welodata.ai/wp-content/uploads/sites/9/2024/10/cropped-weloavatar-180x180.png"
+  },
+  "wordpress-jobs": {
+    "path": "/images/platforms/wordpress-jobs.webp",
+    "source": "https://jobs.wordpress.net/wp-content/uploads/2018/01/cropped-wp-icon-1-32x32.png"
+  },
+  "workana": {
+    "path": "/images/platforms/workana.ico",
+    "source": "https://www.workana.com/favicon.ico"
+  },
   "working-nomads": {
     "path": "/images/platforms/working-nomads.ico",
     "source": "https://d262ri5vl0r1ym.cloudfront.net/jobs/assets/favicon.ico"
   },
+  "x-team": {
+    "path": "/images/platforms/x-team.webp",
+    "source": "https://24205146.fs1.hubspotusercontent-na1.net/hubfs/24205146/Icons/favicon.png"
+  },
   "yc-work-at-a-startup": {
     "path": "/images/platforms/yc-work-at-a-startup.ico",
     "source": "https://bookface-static.ycombinator.com/assets/ycdc/favicon-c8a914eeeba9fe6f7a863b35608b55aeedd7c1ff409c97b9ecb96b7a6c278d70.ico"
+  },
+  "yunojuno": {
+    "path": "/images/platforms/yunojuno.webp",
+    "source": "https://cdn.prod.website-files.com/617142c052164b3310540f1e/61716c2f48a4259d511ad9ef_webclip.png"
   }
 }

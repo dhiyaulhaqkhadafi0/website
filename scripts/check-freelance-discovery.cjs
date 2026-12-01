@@ -36,7 +36,10 @@ for (const p of FREELANCE_PLATFORMS) {
   assert.equal(p.affiliate.status, p.slug === "micro1" ? "active" : affiliatePrograms[p.slug] ? "available" : "none");
   assert.equal(platformOutbound(p).href, p.slug === "micro1" ? "/go/micro1?campaign=website-directory" : p.website);
   if (affiliatePrograms[p.slug]) assert.ok(p.sources.some(source => source.url === affiliatePrograms[p.slug].url));
-  if (p.logo) assert.ok(fs.existsSync(path.join(root, 'public', p.logo.path)));
+  assert.ok(p.logo, `Missing directory logo for ${p.slug}`);
+  assert.match(p.logo.path, new RegExp(`^/images/platforms/${p.slug}\\.(?:ico|webp)$`));
+  assert.equal(new URL(p.logo.source).protocol, "https:");
+  assert.ok(fs.statSync(path.join(root, "public", p.logo.path)).size > 0);
 }
 const sample = FREELANCE_PLATFORMS[0];
 assert.equal(platformOutbound({ ...sample, affiliate: { status: 'pending', affiliateUrl: 'https://example.com/ref', verifiedAt: '2026-10-03', disclosureRequired: true } }).href, sample.website);

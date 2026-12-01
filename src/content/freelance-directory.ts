@@ -18,8 +18,7 @@ type Seed = Pick<FreelancePlatform, "slug" | "name" | "description" | "website" 
 function platform(seed: Seed): FreelancePlatform {
   const { source, checkedAt, ...data } = seed;
   const editorial = editorialFor(seed.slug, seed.type.includes("Job Board"));
-  const logo = (logos as Record<string, { path: string; source: string }>)[seed.slug];
-  return { ...data, ...editorial, logo, affiliate: { status: "none", disclosureRequired: false }, regions: ["Internasional"], experienceLevels: [seed.type === "Talent Network" ? "Berpengalaman" : "Beragam"], personallyTested: false,
+  return { ...data, ...editorial, affiliate: { status: "none", disclosureRequired: false }, regions: ["Internasional"], experienceLevels: [seed.type === "Talent Network" ? "Berpengalaman" : "Beragam"], personallyTested: false,
     status: "Belum dicoba", lastCheckedAt: checkedAt ?? "2026-10-02",
     startSteps: [`Pelajari ${seed.name} melalui sumber resmi di bawah; cek negara dan jalur akses yang tersedia.`, `Siapkan bukti karya untuk ${seed.categories.slice(0, 2).join(" atau ").toLowerCase()}: jelaskan peranmu, proses, dan hasil.`, `Mulai dari ${editorial.workflow[0].toLowerCase()}; lanjutkan sesuai petunjuk resmi platform.`, "Periksa scope, biaya, lokasi, dan jadwal kerja sebelum mengirim aplikasi atau penawaran.", "Catat respons serta hal yang perlu diperbaiki. Evaluasi pendekatan sebelum menambah aplikasi atau membeli fitur tambahan."],
     notes: "Ringkasan berdasarkan informasi publik dari platform, bukan pengalaman penggunaan langsung atau jaminan diterima. Cakupan internasional tidak berarti setiap peluang menerima pelamar dari Indonesia. Level mengikuti persyaratan masing-masing listing.",
@@ -53,9 +52,11 @@ const originalPlatforms: FreelancePlatform[] = [
 ];
 
 const platformsBySlug = new Map([...originalPlatforms, ...additionalPlatforms].map(p => [p.slug, p]));
+const platformLogos: Partial<Record<string, NonNullable<FreelancePlatform["logo"]>>> = logos;
 export const FREELANCE_PLATFORMS = directoryOrder.map(slug => {
   const platform = platformsBySlug.get(slug);
   if (!platform) throw new Error(`Unknown ranked platform: ${slug}`);
+  platform.logo = platformLogos[slug];
   return platform;
 });
 
